@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "4a",
+      "type": "codelldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/4a/main",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "expressions": "native",
+      "stdio": ["${workspaceFolder}/4a/input.txt", null, null],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "71a",
+      "type": "codelldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/71a/main",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "expressions": "native",
+      "stdio": ["${workspaceFolder}/71a/input.txt", null, null],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "231a",
+      "type": "codelldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/231a/main",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "expressions": "native",
+      "stdio": ["${workspaceFolder}/231a/input.txt", null, null],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "1469a",
+      "type": "codelldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/1469a/main",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "expressions": "native",
+      "stdio": ["${workspaceFolder}/1469a/input.txt", null, null],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "580c",
+      "type": "codelldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/580c/main",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "expressions": "native",
+      "stdio": ["${workspaceFolder}/580c/input3.txt", null, null],
+      "console": "integratedTerminal"
+    }
+  ]
+}
